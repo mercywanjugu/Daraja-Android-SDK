@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ECommerceApp</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Register</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="role_customer">Customer</string>
+    <string name="role_admin">Admin</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Login</string>
+    <string name="login_button">Login</string>
+    <string name="no_account">No account? Register</string>
+</resources>
